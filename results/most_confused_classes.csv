@@ -1,0 +1,48 @@
+actual,predicted,count
+Pullover,Coat,139
+T-shirt/top,Shirt,111
+Shirt,T-shirt/top,100
+Shirt,Coat,89
+Pullover,Shirt,87
+Shirt,Pullover,70
+Coat,Pullover,51
+Coat,Shirt,51
+Dress,Coat,39
+Shirt,Dress,37
+Sneaker,Ankle boot,36
+Dress,Shirt,31
+T-shirt/top,Dress,28
+Ankle boot,Sneaker,27
+Coat,Dress,27
+Sandal,Ankle boot,24
+Trouser,Dress,22
+T-shirt/top,Pullover,19
+Pullover,T-shirt/top,17
+Sneaker,Sandal,16
+Sandal,Sneaker,15
+Pullover,Dress,13
+Dress,T-shirt/top,12
+Ankle boot,Sandal,10
+Dress,Pullover,10
+Shirt,Bag,10
+Bag,Sandal,7
+T-shirt/top,Coat,6
+T-shirt/top,Bag,6
+Bag,Sneaker,5
+Trouser,Coat,5
+Bag,Shirt,5
+Bag,Dress,4
+Bag,Pullover,4
+Dress,Bag,4
+Dress,Trouser,4
+Bag,Coat,4
+Bag,T-shirt/top,3
+Trouser,T-shirt/top,2
+Trouser,Bag,1
+Trouser,Shirt,1
+Trouser,Pullover,1
+T-shirt/top,Sandal,1
+Sandal,Bag,1
+Pullover,Sandal,1
+Pullover,Bag,1
+Ankle boot,Shirt,1
