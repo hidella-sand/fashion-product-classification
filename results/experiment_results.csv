@@ -1,0 +1,7 @@
+model,change,expectation,best_epoch,epochs_run,val_loss,val_accuracy,val_macro_f1,train_seconds,training_device,parameters,artifact
+MLP-01,One hidden layer,Basic nonlinear reference,14,15,0.30176484779516854,0.8934166666666666,0.893153901112034,15.338931799982674,cuda,101770,MLP-01.pth
+MLP-02,Add a hidden layer,Learn more complex patterns,15,15,0.30111137187480924,0.89375,0.8932547983095986,18.598368900013156,cuda,109386,MLP-02.pth
+MLP-03,Wider layers,More capacity; possible overfitting,12,15,0.2935128121773402,0.8964166666666666,0.896545062665219,19.40137149998918,cuda,235146,MLP-03.pth
+MLP-04,Dropout 0.2,Reduce overfitting,15,15,0.2965917778412501,0.8938333333333334,0.8935339418447066,17.451371799979825,cuda,235146,MLP-04.pth
+MLP-05,Horizontal flip augmentation,Improve generalization,15,15,0.3031764970223109,0.8925,0.8916723291687564,21.183273700007703,cuda,235146,MLP-05.pth
+MLP-06,Reduce LR on plateau,Improve convergence when loss stalls,14,15,0.2916629009246826,0.8945833333333333,0.8945791150582989,20.126399700006004,cuda,235146,MLP-06.pth

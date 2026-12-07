@@ -1,0 +1,7 @@
+check,passed,observed
+Preprocessing and split,True,Fixed /255 scaling; disjoint saved split
+Initial loss near log(10),True,2.3138 (expected 2.3026)
+Gradient flow,True,See gradient_norms.csv
+Weights updated,True,True
+Loss decreased on tiny batch,True,0.000056
+Tiny-batch memorization,True,100.00%
