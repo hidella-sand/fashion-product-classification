@@ -1,0 +1,4 @@
+model,accuracy,macro_precision,macro_recall,macro_f1,train_seconds,training_device,artifact
+Dummy classifier,0.1,0.01,0.1,0.01818181818181818,0.18526500000007218,CPU,baseline_0.joblib
+Logistic regression (SGD),0.8496666666666667,0.8560866637108198,0.8496666666666666,0.8467008894699009,30.326703600003384,CPU,baseline_1.joblib
+Random forest,0.8815,0.8808558651982997,0.8815,0.8803532784149644,11.117295099997136,CPU,baseline_2.joblib
